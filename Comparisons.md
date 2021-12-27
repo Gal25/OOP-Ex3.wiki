@@ -8,25 +8,25 @@ The basic functions that we will compare the running times:
 ***
 ## _Load & save_
 
-![Load & save](https://drive.google.com/drive/folders/1DD_tawTl60cKGqH5fmYXscT-WZfU_KC4)
+![Load & save](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load.jpeg)
 
-![Load & save Table](https://mail.google.com/mail/u/0/#inbox/KtbxLwgVVbvgJJsVbCMQchstfssZxbkcPL?projector=1&messagePartId=0.4)
+![Load & save Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load%20tester.jpeg)
 
 
 ***
 ## _shortest_path_
 
-![Shortest path](https://mail.google.com/mail/u/0/#inbox/KtbxLwgVVbvgJJsVbCMQchstfssZxbkcPL?projector=1&messagePartId=0.6)
+![Shortest path](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path.jpeg)
 
-![Shortest path Table](https://drive.google.com/drive/folders/1DD_tawTl60cKGqH5fmYXscT-WZfU_KC4)
+![Shortest path Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path%20tester.jpeg)
 
 
 ***
 ## _centerPoint_
 
-![Center](https://drive.google.com/drive/folders/1DD_tawTl60cKGqH5fmYXscT-WZfU_KC4)
+![Center](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/center.jpeg)
 
-![Center Table](https://drive.google.com/drive/folders/1DD_tawTl60cKGqH5fmYXscT-WZfU_KC4)
+![Center Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/center%20tester.jpeg)
 
 
 
@@ -36,7 +36,7 @@ The basic functions that we will compare the running times:
 
 ![TSP](https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpeg)
 
-![TSP Table](https://mail.google.com/mail/u/0/#inbox/KtbxLwgVVbvgJJsVbCMQchstfssZxbkcPL?projector=1&messagePartId=0.5)
+![TSP Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/TSP.jpeg)
 
 
 
