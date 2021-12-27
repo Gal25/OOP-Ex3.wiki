@@ -9,13 +9,6 @@ Link to OOP - Ex2 repository: _https://github.com/Gal25/OOP-Ex2_
 _**The comparison between running times can be seen on the next page which is accompanied by graphs and tables.**_
 
 ***
-The Project Diagram:
-
-
-
-
-
-***
 
 _**By: Dana Cherchenkov and Gal Cohen.**_
 
