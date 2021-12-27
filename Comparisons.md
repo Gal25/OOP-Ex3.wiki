@@ -34,7 +34,7 @@ The basic functions that we will compare the running times:
 
 ## _TSP_
 
-![TSP ](https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpeg = 250x250)
+![TSP ](https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpegs=200)
 
 ![TSP Table](https://mail.google.com/mail/u/0/#inbox/KtbxLwgVVbvgJJsVbCMQchstfssZxbkcPL?projector=1&messagePartId=0.5)
 
