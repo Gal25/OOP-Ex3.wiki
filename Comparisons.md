@@ -4,3 +4,8 @@ The basic functions that we will compare the running times:
 * shortest_path
 * centerPoint
 * TSP
+
+***
+## _Load & save_
+
+![](https://mail.google.com/mail/u/0/#inbox/KtbxLwgVVbvgJJsVbCMQchstfssZxbkcPL?projector=1&messagePartId=0.3)
