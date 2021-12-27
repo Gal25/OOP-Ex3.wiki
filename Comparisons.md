@@ -36,7 +36,7 @@ The basic functions that we will compare the running times:
 
 ## _TSP_
 
-<img src="https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpeg" width="300" height="550">
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/TSP%20true.jpeg" width="300" height="550">
 
 
 <img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/TSP.jpeg" width="250">
