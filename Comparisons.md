@@ -10,7 +10,8 @@ The basic functions that we will compare the running times:
 
 <img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load.jpeg" width="500">
 
-![Load & save Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load%20tester.jpeg)
+
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load%20tester.jpeg" width="250">
 
 
 ***
@@ -19,7 +20,7 @@ The basic functions that we will compare the running times:
 <img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path.jpeg" width="300" height="550">
 
 
-![Shortest path Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path%20tester.jpeg)
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path%20tester.jpeg" width="250">
 
 
 ***
@@ -38,7 +39,7 @@ The basic functions that we will compare the running times:
 <img src="https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpeg" width="300" height="550">
 
 
-![TSP Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/TSP.jpeg)
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/TSP.jpeg" width="250">
 
 
 
