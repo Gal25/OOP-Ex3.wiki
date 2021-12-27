@@ -8,7 +8,7 @@ The basic functions that we will compare the running times:
 ***
 ## _Load & save_
 
-![Load & save](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load.jpeg)
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load.jpeg" width="500">
 
 ![Load & save Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/save%20and%20load%20tester.jpeg)
 
@@ -16,7 +16,8 @@ The basic functions that we will compare the running times:
 ***
 ## _shortest_path_
 
-![Shortest path](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path.jpeg)
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path.jpeg" width="300" height="550">
+
 
 ![Shortest path Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/shortest%20path%20tester.jpeg)
 
@@ -24,17 +25,18 @@ The basic functions that we will compare the running times:
 ***
 ## _centerPoint_
 
-![Center](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/center.jpeg)
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/center.jpeg" width="550">
 
-![Center Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/center%20tester.jpeg)
 
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/center%20tester.jpeg" width="250">
 
 
 ***
 
 ## _TSP_
 
-![TSP](https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpeg)
+<img src="https://github.com/Gal25/OOP-Ex3/blob/main/TSP%20true.jpeg" width="300" height="550">
+
 
 ![TSP Table](https://github.com/Gal25/OOP-Ex3/blob/main/images%20to%20Ex3%20OOP/TSP.jpeg)
 
