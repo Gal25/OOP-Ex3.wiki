@@ -5,6 +5,8 @@ The basic functions that we will compare the running times:
 * centerPoint
 * TSP
 
+All the data in the tables are given in units of milliseconds (ms).
+
 ***
 ## _Load & save_
 
